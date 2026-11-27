@@ -1,0 +1,83 @@
+export type Lang = "en" | "ms" | "zh";
+
+export const LANGS: { code: Lang; label: string }[] = [
+  { code: "en", label: "EN" },
+  { code: "ms", label: "BM" },
+  { code: "zh", label: "中文" },
+];
+
+export const STRINGS = {
+  en: {
+    title: "AI Assistant",
+    showMore: "Show {n} more",
+    subtitle: "Typically replies instantly",
+    greeting:
+      "Hi! 👋 Welcome to **MMK Industries**. I can help you find welding machines, power tools, generators and more, check prices and delivery fees, or connect you with our team. How can I help?",
+    placeholder: "Type your question…",
+    send: "Send",
+    whatsapp: "WhatsApp us",
+    newChat: "New chat",
+    close: "Close chat",
+    disclaimer: "AI assistant. Please confirm important details with our team.",
+    searching: "Searching our catalogue…",
+    checkingProduct: "Checking product details…",
+    checkingShipping: "Calculating delivery fee…",
+    thinking: "Typing…",
+    priceOnRequest: "Price on request",
+    view: "View",
+    enquire: "Enquire",
+    suggestions: [
+      "Recommend a MIG welding machine",
+      "Do you have Karcher pressure washers?",
+      "How much is delivery to Sabah?",
+      "Do you repair welding machines?",
+    ],
+  },
+  ms: {
+    title: "Pembantu AI",
+    showMore: "Lihat {n} lagi",
+    subtitle: "Biasanya membalas serta-merta",
+    greeting:
+      "Hai! 👋 Selamat datang ke **MMK Industries**. Saya boleh bantu anda cari mesin kimpalan, alatan kuasa, generator dan lain-lain, semak harga dan caj penghantaran, atau hubungkan anda dengan pasukan kami. Apa yang boleh saya bantu?",
+    placeholder: "Taip soalan anda…",
+    send: "Hantar",
+    whatsapp: "WhatsApp kami",
+    newChat: "Sembang baharu",
+    close: "Tutup sembang",
+    disclaimer: "Pembantu AI. Sila sahkan butiran penting dengan pasukan kami.",
+    searching: "Mencari dalam katalog…",
+    checkingProduct: "Menyemak butiran produk…",
+    checkingShipping: "Mengira caj penghantaran…",
+    thinking: "Sedang menaip…",
+    priceOnRequest: "Harga atas permintaan",
+    view: "Lihat",
+    enquire: "Tanya",
+    suggestions: [
+      "Cadangkan mesin kimpalan MIG",
+      "Ada pencuci tekanan Karcher?",
+      "Berapa caj penghantaran ke Sabah?",
+      "Boleh baiki mesin kimpalan?",
+    ],
+  },
+  zh: {
+    title: "AI 助手",
+    showMore: "显示更多 {n} 个",
+    subtitle: "通常即时回复",
+    greeting:
+      "您好！👋 欢迎来到 **MMK Industries**。我可以帮您寻找焊机、电动工具、发电机等产品，查询价格和运费，或为您联系我们的团队。请问有什么可以帮您？",
+    placeholder: "请输入您的问题…",
+    send: "发送",
+    whatsapp: "WhatsApp 联系我们",
+    newChat: "新对话",
+    close: "关闭对话",
+    disclaimer: "AI 助手，重要信息请与我们的团队确认。",
+    searching: "正在搜索产品…",
+    checkingProduct: "正在查看产品详情…",
+    checkingShipping: "正在计算运费…",
+    thinking: "正在输入…",
+    priceOnRequest: "价格请询问",
+    view: "查看",
+    enquire: "询问",
+    suggestions: ["推荐一台 MIG 焊机", "有卖 Karcher 高压清洗机吗？", "寄到沙巴运费多少？", "可以维修焊机吗？"],
+  },
+} satisfies Record<Lang, Record<string, string | string[]>>;
