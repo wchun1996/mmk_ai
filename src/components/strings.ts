@@ -8,11 +8,11 @@ export const LANGS: { code: Lang; label: string }[] = [
 
 export const STRINGS = {
   en: {
-    title: "AI Assistant",
+    title: "Max · AI Assistant",
     showMore: "Show {n} more",
     subtitle: "Typically replies instantly",
     greeting:
-      "Hi! 👋 Welcome to **MMK Industries**. I can help you find welding machines, power tools, generators and more, check prices and delivery fees, or connect you with our team. How can I help?",
+      "Hi! 👋 I'm **Max**, the AI assistant at **MMK Industries**. I can help you find welding machines, power tools, generators and more, check prices and delivery fees, or connect you with our team. How can I help?",
     placeholder: "Type your question…",
     send: "Send",
     whatsapp: "WhatsApp us",
@@ -34,11 +34,11 @@ export const STRINGS = {
     ],
   },
   ms: {
-    title: "Pembantu AI",
+    title: "Max · Pembantu AI",
     showMore: "Lihat {n} lagi",
     subtitle: "Biasanya membalas serta-merta",
     greeting:
-      "Hai! 👋 Selamat datang ke **MMK Industries**. Saya boleh bantu anda cari mesin kimpalan, alatan kuasa, generator dan lain-lain, semak harga dan caj penghantaran, atau hubungkan anda dengan pasukan kami. Apa yang boleh saya bantu?",
+      "Hai! 👋 Saya **Max**, pembantu AI **MMK Industries**. Saya boleh bantu anda cari mesin kimpalan, alatan kuasa, generator dan lain-lain, semak harga dan caj penghantaran, atau hubungkan anda dengan pasukan kami. Apa yang boleh saya bantu?",
     placeholder: "Taip soalan anda…",
     send: "Hantar",
     whatsapp: "WhatsApp kami",
@@ -60,11 +60,11 @@ export const STRINGS = {
     ],
   },
   zh: {
-    title: "AI 助手",
+    title: "Max · AI 助手",
     showMore: "显示更多 {n} 个",
     subtitle: "通常即时回复",
     greeting:
-      "您好！👋 欢迎来到 **MMK Industries**。我可以帮您寻找焊机、电动工具、发电机等产品，查询价格和运费，或为您联系我们的团队。请问有什么可以帮您？",
+      "您好！👋 我是 **Max**，**MMK Industries** 的 AI 助手。我可以帮您寻找焊机、电动工具、发电机等产品，查询价格和运费，或为您联系我们的团队。请问有什么可以帮您？",
     placeholder: "请输入您的问题…",
     send: "发送",
     whatsapp: "WhatsApp 联系我们",

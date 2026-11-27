@@ -157,7 +157,11 @@ export default function ChatBox({
         <div className="flex items-center gap-3 px-4 pt-3 pb-2.5">
           <div className="relative shrink-0">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/logo.jpg" alt="MMK Industries" className="h-11 w-11 rounded-sm bg-white object-cover ring-2 ring-accent" />
+            <img
+              src="/logo.jpg"
+              alt="MMK Industries"
+              className="h-11 w-11 rounded-sm bg-white object-cover ring-2 ring-accent"
+            />
             <span className="absolute -right-1 -bottom-1 h-3.5 w-3.5 rounded-full border-2 border-navy-900 bg-green-400" />
           </div>
           <div className="min-w-0 flex-1">
@@ -168,7 +172,11 @@ export default function ChatBox({
             </p>
           </div>
           <IconButton onClick={reset} label={t.newChat}>
-            <path strokeLinecap="round" strokeLinejoin="round" d="M4 4v6h6M20 20v-6h-6M5.5 15a7 7 0 0 0 12.4 2M18.5 9A7 7 0 0 0 6.1 7" />
+            <path
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              d="M4 4v6h6M20 20v-6h-6M5.5 15a7 7 0 0 0 12.4 2M18.5 9A7 7 0 0 0 6.1 7"
+            />
           </IconButton>
           {onClose && (
             <IconButton onClick={onClose} label={t.close}>
@@ -178,7 +186,11 @@ export default function ChatBox({
         </div>
         <div className="flex items-center justify-between gap-2 px-4 pb-2.5">
           <p className="truncate text-[11px] text-blue-100/80">{t.subtitle}</p>
-          <div className="flex shrink-0 border border-white/25 text-[11px] font-bold" role="group" aria-label="Language">
+          <div
+            className="flex shrink-0 border border-white/25 text-[11px] font-bold"
+            role="group"
+            aria-label="Language"
+          >
             {LANGS.map(({ code, label }) => (
               <button
                 key={code}
@@ -205,24 +217,31 @@ export default function ChatBox({
           ) : (
             <div key={m.id} className="space-y-2.5">
               {m.content && <Bubble role="assistant" content={m.content} error={m.error} />}
-              {m.products?.length ? <ProductCards items={m.products} lang={lang} /> : null}
+              {m.products?.length ? (
+                <div className="pl-10">
+                  <ProductCards items={m.products} lang={lang} />
+                </div>
+              ) : null}
             </div>
           ),
         )}
 
         {status && (
-          <div className="flex items-center gap-2.5 border-l-4 border-accent bg-white px-3 py-2 shadow-sm">
-            <span className="flex gap-1">
-              <span className="typing-dot h-1.5 w-1.5 bg-accent" />
-              <span className="typing-dot h-1.5 w-1.5 bg-accent" />
-              <span className="typing-dot h-1.5 w-1.5 bg-accent" />
-            </span>
-            <span className="text-[11px] font-semibold tracking-wider text-gray-600 uppercase">{status}</span>
+          <div className="flex items-center gap-2">
+            <MaxAvatar />
+            <div className="flex flex-1 items-center gap-2.5 border-l-4 border-accent bg-white px-3 py-2 shadow-sm">
+              <span className="flex gap-1">
+                <span className="typing-dot h-1.5 w-1.5 bg-accent" />
+                <span className="typing-dot h-1.5 w-1.5 bg-accent" />
+                <span className="typing-dot h-1.5 w-1.5 bg-accent" />
+              </span>
+              <span className="text-[11px] font-semibold tracking-wider text-gray-600 uppercase">{status}</span>
+            </div>
           </div>
         )}
 
         {showSuggestions && (
-          <div className="grid grid-cols-1 gap-2 pt-1 sm:grid-cols-2">
+          <div className="grid grid-cols-1 gap-2 pt-1 pl-10 sm:grid-cols-2">
             {t.suggestions.map((s) => (
               <button
                 key={s}
@@ -301,9 +320,10 @@ function Bubble({ role, content, error }: { role: "user" | "assistant"; content:
     );
   }
   return (
-    <div className="flex justify-start">
+    <div className="flex items-start justify-start gap-2">
+      <MaxAvatar />
       <div
-        className={`chat-md max-w-[92%] border-l-4 px-3.5 py-2.5 text-[15px] leading-relaxed shadow-sm ${
+        className={`chat-md max-w-[85%] border-l-4 px-3.5 py-2.5 text-[15px] leading-relaxed shadow-sm ${
           error ? "border-red-500 bg-red-50 text-red-800" : "border-accent bg-white text-gray-800"
         }`}
       >
@@ -320,6 +340,19 @@ function Bubble({ role, content, error }: { role: "user" | "assistant"; content:
         </ReactMarkdown>
       </div>
     </div>
+  );
+}
+
+function MaxAvatar() {
+  return (
+    // eslint-disable-next-line @next/next/no-img-element
+    <img
+      src="/max-avatar-sm.jpg"
+      alt="Max"
+      width={32}
+      height={32}
+      className="mt-0.5 h-8 w-8 shrink-0 rounded-sm bg-white object-cover shadow-sm ring-2 ring-accent"
+    />
   );
 }
 

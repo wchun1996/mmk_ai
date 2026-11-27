@@ -1,4 +1,4 @@
-# MMK Assistant
+# Max: MMK Industries AI Assistant
 
 AI chat assistant for MMK Industries (https://www.mmkind.com.my). It answers customer questions in English, Bahasa Malaysia or Chinese, searches the live product catalogue, estimates delivery fees, and hands customers over to WhatsApp.
 
@@ -36,11 +36,11 @@ npm run dev                  # http://localhost:3000
 
 ## Add it to the storefront
 
-1. Deploy this app (Vercel works, like the storefront). Set the env vars from `.env.example`, and set `EMBED_ALLOWED_ORIGINS` to the storefront's domains.
+1. Deploy this app (Vercel works, like the storefront) at `https://ai.mmkind.com.my`: add the domain in Vercel under Settings → Domains and create a DNS CNAME record `ai` → `cname.vercel-dns.com`. Set the env vars from `.env.example`, and set `EMBED_ALLOWED_ORIGINS` to the storefront's domains.
 2. In `mmk_industries/public/index.html`, before `</body>`:
 
    ```html
-   <script src="https://YOUR-CHAT-DOMAIN/widget.js" defer></script>
+   <script src="https://ai.mmkind.com.my/widget.js" defer></script>
    ```
 
 This adds a navy chat button at the bottom right. It opens the assistant in a panel on desktop and full screen on phones. The language follows the storefront's i18next setting (`localStorage.i18nextLng`).

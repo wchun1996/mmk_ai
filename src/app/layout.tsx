@@ -9,9 +9,8 @@ const plex = IBM_Plex_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "MMK Assistant | MMK Industries",
+  title: "Max · AI Assistant | MMK Industries",
   description: "Ask MMK Industries about welding machines, power tools, generators and more.",
-  icons: { icon: "/logo.jpg" },
 };
 
 export const viewport: Viewport = {

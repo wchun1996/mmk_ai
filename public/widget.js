@@ -1,6 +1,6 @@
 /*
- * MMK Assistant launcher. Add to the storefront (mmk_industries/public/index.html):
- *   <script src="https://YOUR-CHAT-DOMAIN/widget.js" defer></script>
+ * Max (MMK Industries AI assistant) launcher. Add to the storefront (mmk_industries/public/index.html):
+ *   <script src="https://ai.mmkind.com.my/widget.js" defer></script>
  * Adds a labelled "Chat with us" button (plus a greeting bubble after a few seconds)
  * that opens the assistant in an iframe.
  */
@@ -13,9 +13,9 @@
   var GREETING_DELAY_MS = 4000;
 
   var TEXT = {
-    en: { label: "Chat with us", sub: "Ask about products & prices", greet: "Hi! 👋 Need help choosing a welding machine or tool? Ask me anything.", close: "Close" },
-    ms: { label: "Sembang dengan kami", sub: "Tanya produk & harga", greet: "Hai! 👋 Perlukan bantuan memilih mesin kimpalan atau alatan? Tanya saja.", close: "Tutup" },
-    zh: { label: "在线咨询", sub: "产品与价格查询", greet: "您好！👋 需要帮忙挑选焊机或工具吗？欢迎随时询问。", close: "关闭" },
+    en: { label: "Chat with us", sub: "Ask about products & prices", greet: "Hi, I'm Max! 👋 Need help choosing a welding machine or tool? Ask me anything.", close: "Close" },
+    ms: { label: "Sembang dengan kami", sub: "Tanya produk & harga", greet: "Hai, saya Max! 👋 Perlukan bantuan memilih mesin kimpalan atau alatan? Tanya saja.", close: "Tutup" },
+    zh: { label: "在线咨询", sub: "产品与价格查询", greet: "您好，我是 Max！👋 需要帮忙挑选焊机或工具吗？欢迎随时询问。", close: "关闭" },
   };
 
   function lang() {
@@ -113,7 +113,7 @@
     if (!frame) {
       frame = document.createElement("iframe");
       frame.id = "mmk-chat-frame";
-      frame.title = "MMK Assistant";
+      frame.title = "Max, MMK Industries AI assistant";
       frame.src = origin + "/embed?lang=" + L;
       frame.allow = "clipboard-write";
       document.body.appendChild(frame);
