@@ -8,6 +8,13 @@ export const LANGS: { code: Lang; label: string }[] = [
 
 export const STRINGS = {
   en: {
+    whatsappCta: "Chat on WhatsApp",
+    whatsappSub: "Our team replies during opening hours",
+    visitTitle: "Visit our shop",
+    hours: "Mon–Sat 9:00am–5:30pm · Closed Sunday",
+    googleMaps: "Google Maps",
+    waze: "Waze",
+    whatsappPrefill: "Hi MMK Industries, I was chatting with Max on your website and would like some help.",
     title: "Max · AI Assistant",
     showMore: "Show {n} more",
     subtitle: "Typically replies instantly",
@@ -34,6 +41,13 @@ export const STRINGS = {
     ],
   },
   ms: {
+    whatsappCta: "Sembang di WhatsApp",
+    whatsappSub: "Pasukan kami membalas dalam waktu operasi",
+    visitTitle: "Kunjungi kedai kami",
+    hours: "Isnin–Sabtu 9.00 pagi–5.30 petang · Tutup Ahad",
+    googleMaps: "Google Maps",
+    waze: "Waze",
+    whatsappPrefill: "Hai MMK Industries, saya baru bersembang dengan Max di laman web anda dan perlukan bantuan.",
     title: "Max · Pembantu AI",
     showMore: "Lihat {n} lagi",
     subtitle: "Biasanya membalas serta-merta",
@@ -60,6 +74,13 @@ export const STRINGS = {
     ],
   },
   zh: {
+    whatsappCta: "WhatsApp 联系我们",
+    whatsappSub: "营业时间内团队会尽快回复",
+    visitTitle: "欢迎到店",
+    hours: "周一至周六 9:00am–5:30pm · 周日休息",
+    googleMaps: "Google 地图",
+    waze: "Waze",
+    whatsappPrefill: "您好 MMK Industries，我刚在网站上和 Max 聊天，想咨询一下。",
     title: "Max · AI 助手",
     showMore: "显示更多 {n} 个",
     subtitle: "通常即时回复",

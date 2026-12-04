@@ -108,7 +108,7 @@ async function runTool(tools: ChatTool[], name: string, rawArgs: string): Promis
 }
 
 const FALLBACK_TEXT =
-  "Sorry, I can't help with that here. Please contact our team on WhatsApp: https://wa.me/60167387329";
+  "Sorry, I can't help with that here. Please contact our team on WhatsApp.\n\n[[whatsapp]]";
 
 async function runChat(
   lang: "en" | "ms" | "zh",

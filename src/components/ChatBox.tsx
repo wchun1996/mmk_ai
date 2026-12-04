@@ -4,6 +4,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import ReactMarkdown from "react-markdown";
 import type { ProductCard } from "@/lib/tools";
 import ProductCards from "./ProductCards";
+import ActionCards, { extractActions, type Action } from "./ActionCards";
 import { LANGS, STRINGS, type Lang } from "./strings";
 
 type Msg = { id: string; role: "user" | "assistant"; content: string; products?: ProductCard[]; error?: boolean };
@@ -215,14 +216,7 @@ export default function ChatBox({
           m.role === "user" ? (
             <Bubble key={m.id} role="user" content={m.content} />
           ) : (
-            <div key={m.id} className="space-y-2.5">
-              {m.content && <Bubble role="assistant" content={m.content} error={m.error} />}
-              {m.products?.length ? (
-                <div className="pl-10">
-                  <ProductCards items={m.products} lang={lang} />
-                </div>
-              ) : null}
-            </div>
+            <AssistantMessage key={m.id} m={m} lang={lang} />
           ),
         )}
 
@@ -305,6 +299,27 @@ export default function ChatBox({
           </a>
         </div>
       </div>
+    </div>
+  );
+}
+
+function AssistantMessage({ m, lang }: { m: Msg; lang: Lang }) {
+  const { text, actions } = extractActions(m.content);
+  // Errors always offer the WhatsApp handover.
+  const shown: Action[] = m.error && !actions.includes("whatsapp") ? [...actions, "whatsapp"] : actions;
+  return (
+    <div className="space-y-2.5">
+      {text && <Bubble role="assistant" content={text} error={m.error} />}
+      {m.products?.length ? (
+        <div className="pl-10">
+          <ProductCards items={m.products} lang={lang} />
+        </div>
+      ) : null}
+      {shown.length ? (
+        <div className="pl-10">
+          <ActionCards actions={shown} lang={lang} />
+        </div>
+      ) : null}
     </div>
   );
 }
